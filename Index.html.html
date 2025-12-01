@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<title>Barangay Sta. Cruz</title>
+
+<style>
+  /* Reset */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body, html {
+    height: 100%;
+    font-family: Arial, sans-serif;
+    color: white;
+  }
+
+  /* Navbar */
+  .navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 60px;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+  }
+
+  .logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: bold;
+    font-size: 18px;
+    color: white;
+  }
+
+  .logo-area img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+  }
+
+  .nav-links > a,
+  .dropbtn {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 15px;
+    cursor: pointer;
+    position: relative;
+    padding: 6px 0;
+    user-select: none;
+  }
+
+  .nav-links > a:hover,
+  .dropbtn:hover {
+    opacity: 0.7;
+  }
+
+  /* Dropdown container */
+  .dropdown {
+    position: relative;
+    display: inline-block;
+  }
+
+  /* Dropdown button with arrow */
+  .dropbtn {
+    padding-right: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .dropbtn::after {
+    content: "▼";
+    font-size: 10px;
+    margin-left: 4px;
+    display: inline-block;
+    line-height: 1;
+  }
+
+  /* Dropdown content (hidden by default) */
+  .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: rgba(0,0,0,0.9);
+    min-width: 170px;
+    border-radius: 5px;
+    top: 30px;
+    left: 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+    z-index: 1001;
+  }
+
+  .dropdown-content a {
+    color: white;
+    padding: 10px 20px;
+    display: block;
+    text-decoration: none;
+    font-size: 14px;
+  }
+
+  .dropdown-content a:hover {
+    background: rgba(255,255,255,0.15);
+  }
+
+  /* Show dropdown on hover */
+  .dropdown:hover .dropdown-content {
+    display: block;
+  }
+
+  /* Hero section */
+  .hero {
+    font-size: larger;
+    position: relative;
+    height: 100vh;
+    background-image: url('https://live.staticflickr.com/4771/25828268187_85b61f7b4f_o.jpg');
+    background-size: cover;
+    background-position: center;
+  }
+
+  /* Dark overlay on hero */
+  .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    z-index: 1;
+  }
+
+  /* Content container */
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 450px;
+    padding: 0 60px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+  }
+
+  /* Title */
+  .hero-content h1 {
+    font-weight: 900;
+    font-size: 48px;
+    letter-spacing: 1px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    text-transform: none;
+  }
+
+
+  /* Paragraph */
+  .hero-content p {
+    font-weight: 500;
+    font-size: 17px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+    max-width: 420px;
+  }
+
+  /* Button */
+  .btn {
+    background-color: #777;
+    color: white;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 3px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    max-width: 160px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    user-select: none;
+
+  }
+
+  .btn:hover {
+    background-color: #555;
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .hero-content {
+      max-width: 90%;
+      padding: 0 20px;
+    }
+
+    .navbar {
+      padding: 10px 20px;
+    }
+
+    .nav-links {
+      gap: 15px;
+    }
+
+    .hero-content h1 {
+      font-size: 36px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION BAR -->
+<div class="navbar">
+  <div class="logo-area">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe3q-SojBDUiZa1qrxqpV_uljl_C7MQQwEOw&s" alt="Logo" />
+    BARANGAY STA. CRUZ
+  </div>
+
+  <div class="nav-links">
+    <a href="#">HOME</a>
+
+    <div class="dropdown">
+      <span class="dropbtn">ABOUT</span>
+      <div class="dropdown-content">
+        <a href="#">History</a>
+        <a href="#">Services</a>
+        <a href="#">Mission & Vision</a>
+      </div>
+    </div>
+
+    <a href="#">CONTACTS</a>
+    <a href="#">ADDRESS</a>
+
+    <div class="dropdown">
+      <span class="dropbtn">PEOPLE</span>
+      <div class="dropdown-content">
+        <a href="#">Barangay Council</a>
+        <a href="#">Sanggunian Kabataan (SK)</a>
+        <a href="#">Lupon Tagapamayapa</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Welcome to Barangay Sta.Cruz 
+    </h1>
+    <p>We take pride in helping people from all walks of life achieve the justice and peace they deserve.</p>
+    <a href="#" class="btn">KNOW MORE</a>
+
+  </div>
+
+  
+
+</body>
+</html>
+
+
+
